@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Wonhyoek Kim 👋
 
-<!--
-**wonhyoek-kim/wonhyoek-kim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technology & Computer Science Educator | AI-integrated STEM Education | EdTech & Open-source Tools**
 
-Here are some ideas to get you started:
+## About
+Educator based in South Korea, working at the intersection of computer science, AI, and STEM education.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+- AI-integrated STEM education
+- Teacher workflow automation tools (roadmap)
+- Programming and robotics curriculum design (roadmap)
+- Open-source educational tools
+
+## Selected Projects
+No public repositories yet. Planned (not yet public):
+- AI education toolkit (roadmap)
+- STEM curriculum (roadmap)
+- Multi-agent debate (roadmap)
+
+## Education & Experience
+- Master's degree in progress
+
+## Links
+- GitHub: https://github.com/wonhyoek-kim
