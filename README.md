@@ -12,7 +12,7 @@ Educator based in South Korea, working at the intersection of computer science, 
 - Open-source educational tools
 
 ## Selected Projects
-No public repositories yet. Planned (not yet public):
+My bilingual [professional portfolio](https://wonhyoek-kim.github.io/) is now live. Educational tool releases are planned:
 - AI education toolkit (roadmap)
 - STEM curriculum (roadmap)
 - Multi-agent debate (roadmap)
@@ -21,4 +21,5 @@ No public repositories yet. Planned (not yet public):
 - Master's degree in progress
 
 ## Links
+- Portfolio (English / 한국어): https://wonhyoek-kim.github.io/
 - GitHub: https://github.com/wonhyoek-kim
